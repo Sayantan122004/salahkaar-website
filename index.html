@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salahkaar Consultants</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Welcome to Salahkaar Consultants</h1>
+<p>HR Solutions that drive growth 🚀</p>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About</h2>
+  <p>We provide HR consulting and recruitment services.</p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <ul>
+    <li>HR Consulting</li>
+    <li>Recruitment</li>
+    <li>Training & Development</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: info@salahkaar.com</p>
+</section>
+
+<!-- 🤖 Chatbot -->
+<button id="chatBtn">💬</button>
+
+<div id="chatbox">
+  <div class="tabs">
+    <div id="chatTab" class="active">💬 Chat</div>
+    <div id="voiceTab">🎤 Voice</div>
+  </div>
+
+  <div id="chatContent">
+    <div id="messages"></div>
+    <input id="userInput" placeholder="Ask something...">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+
+  <div id="voiceContent">
+    <p>Click below and speak</p>
+    <button onclick="startVoice()">Start Voice</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

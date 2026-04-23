@@ -1,0 +1,63 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+nav a {
+  margin: 10px;
+}
+
+/* Chat Button */
+#chatBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px;
+  border-radius: 50%;
+  background: #1a7a6e;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Chatbox */
+#chatbox {
+  display: none;
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 300px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  background: #1a7a6e;
+  color: white;
+}
+
+.tabs div {
+  flex: 1;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.tabs .active {
+  background: #145f56;
+}
+
+/* Chat */
+#messages {
+  height: 150px;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+/* Voice */
+#voiceContent {
+  display: none;
+  padding: 15px;
+}
